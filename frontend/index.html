@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Admission System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Student Admission Management</h1>
+
+    <form id="studentForm">
+      <input type="hidden" id="studentId" />
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="phone" placeholder="Phone (10 digits)" required />
+      <select id="course" required>
+        <option value="">Select Course</option>
+        <option>BE</option>
+        <option>B.Tech</option>
+        <option>B.Sc</option>
+        <option>B.Com</option>
+        <option>BBA</option>
+        <option>BCA</option>
+        <option>MBA</option>
+        <option>MCA</option>
+        <option>M.Tech</option>
+      </select>
+      <input type="number" id="age" placeholder="Age" required />
+      <textarea id="address" placeholder="Address" required></textarea>
+      <button type="submit" id="submitBtn">Admit Student</button>
+      <button type="button" id="cancelBtn" style="display:none;">Cancel</button>
+    </form>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="🔍 Search by name, email, or course..." />
+    </div>
+
+    <h2>Admitted Students</h2>
+    <table id="studentsTable">
+      <thead>
+        <tr>
+          <th>Name</th><th>Email</th><th>Phone</th>
+          <th>Course</th><th>Age</th><th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
